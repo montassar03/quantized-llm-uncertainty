@@ -1,4 +1,4 @@
-"""Create quantized ensemble members (RTN or LPE-BSR) and evaluate each on MMLU.
+"""Create quantized ensemble members (RTN, LPE-BSR or stochastic GPTQ) and evaluate each on MMLU.
 
 Each member is built from the original weights with its own seed and saved to
 <out-root>/<mode>/int<bits>/seed_XX/{probs.npz, metrics.json}. Existing members are skipped,
@@ -21,7 +21,7 @@ from quantization.lpe_bsr import make_member, save_original_weights
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True, help="path to the model folder")
-    parser.add_argument("--mode", default="bsr", choices=["bsr", "rtn"])
+    parser.add_argument("--mode", default="bsr", choices=["bsr", "rtn", "gptq_sr"])
     parser.add_argument("--bits", type=int, default=5)
     parser.add_argument("--seed-start", type=int, default=1)
     parser.add_argument("--num-seeds", type=int, default=1)
@@ -30,6 +30,10 @@ def main():
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--limit", type=int, default=None, help="only the first N questions (for testing)")
     parser.add_argument("--originals-device", default="cuda", choices=["cuda", "cpu"])
+    # GPTQ calibration (only used with --mode gptq_sr)
+    parser.add_argument("--calib-samples", type=int, default=128)
+    parser.add_argument("--calib-seq-len", type=int, default=2048)
+    parser.add_argument("--calib-seed", type=int, default=0)
     args = parser.parse_args()
 
     # RTN is deterministic: one member is enough
@@ -47,12 +51,21 @@ def main():
     model.eval()
     originals = save_original_weights(model, device=args.originals_device)
 
+    calib = None
+    if args.mode == "gptq_sr":
+        from quantization.calibration import get_wikitext2_calibration
+        from quantization.gptq_sr import make_gptq_member
+        calib = get_wikitext2_calibration(tokenizer, args.calib_samples, args.calib_seq_len, args.calib_seed)
+
     dataset = load_mmlu(limit=args.limit)
     labels = np.array(dataset["answer"])
 
     for seed in todo:
         t0 = time.time()
-        make_member(model, originals, bits=args.bits, mode=args.mode, seed=seed)
+        if args.mode == "gptq_sr":
+            make_gptq_member(model, originals, calib, bits=args.bits, mode="sr", seed=seed)
+        else:
+            make_member(model, originals, bits=args.bits, mode=args.mode, seed=seed)
         t_quant = time.time() - t0
 
         probs, mass = evaluate_mmlu(model, tokenizer, dataset, batch_size=args.batch_size)
@@ -70,6 +83,10 @@ def main():
             "seconds_quantize": round(t_quant, 1),
             "seconds_total": round(time.time() - t0, 1),
         }
+        if args.mode == "gptq_sr":
+            metrics.update({"calib": "wikitext2", "calib_samples": args.calib_samples,
+                            "calib_seq_len": args.calib_seq_len, "calib_seed": args.calib_seed,
+                            "act_order": True, "true_sequential": True})
         member_dir = out_dir / f"seed_{seed:02d}"
         member_dir.mkdir(parents=True, exist_ok=True)
         np.savez(member_dir / "probs.npz", probs=probs, labels=labels, mass=mass,

@@ -1,0 +1,22 @@
+{
+  "mode": "gptq_sr",
+  "bits": 5,
+  "seed": 13,
+  "dtype": "fp32",
+  "batch_size": 8,
+  "n_questions": 14042,
+  "accuracy": 0.620566870816123,
+  "error": 0.37943312918387695,
+  "nll": 1.0722671747207642,
+  "ece": 0.1569749678752647,
+  "mean_mass_on_ABCD": 0.9933316707611084,
+  "min_mass_on_ABCD": 0.30664730072021484,
+  "seconds_quantize": 1561.7,
+  "seconds_total": 3199.4,
+  "calib": "wikitext2",
+  "calib_samples": 128,
+  "calib_seq_len": 2048,
+  "calib_seed": 0,
+  "act_order": true,
+  "true_sequential": true
+}

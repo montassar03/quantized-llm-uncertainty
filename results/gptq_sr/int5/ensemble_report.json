@@ -1,0 +1,30 @@
+{
+  "n_members": 20,
+  "n_questions": 14042,
+  "reference": {
+    "error": 0.3524426719840479,
+    "nll": 1.028166651725769,
+    "ece": 0.15131271190452125
+  },
+  "members": {
+    "error_mean": 0.37758510183734506,
+    "error_std": 0.004535472598659901,
+    "nll_mean": 1.0969435214996337,
+    "nll_std": 0.044864526914681735
+  },
+  "ensemble": {
+    "error": 0.36034752884204524,
+    "nll": 0.939180850982666,
+    "ece": 0.09998610405191162
+  },
+  "diversity": {
+    "avg_member_loss": 1.0969435214996337,
+    "ambiguity": 0.10303028821945182,
+    "ensemble_loss": 0.9939132332801819,
+    "pairwise_disagreement": 0.21609382379178252,
+    "flip_rate_vs_reference": 0.16880074063523715,
+    "mean_mutual_information": 0.08772993087768555,
+    "mutual_information_wrong": 0.12252973765134811,
+    "mutual_information_right": 0.06812548637390137
+  }
+}
