@@ -1,0 +1,191 @@
+{
+  "members_folder": "results/bsr/int5",
+  "reference_folder": "results/fp/fp32",
+  "difficulty_file": "results/mmlu_difficulty.json",
+  "n_members": 20,
+  "n_questions": 14042,
+  "difficulty_definition": "FP32 per-subject accuracy; lower accuracy is harder",
+  "uncertainty_level": "constrained four-option MMLU answer-choice distribution",
+  "epistemic_caveat": "EU denotes between-quantized-member disagreement, an epistemic proxy, not verified posterior epistemic uncertainty",
+  "k": 10,
+  "hard_subjects": [
+    "abstract_algebra",
+    "moral_scenarios",
+    "college_mathematics",
+    "global_facts",
+    "high_school_mathematics",
+    "college_physics",
+    "high_school_physics",
+    "college_chemistry",
+    "formal_logic",
+    "elementary_mathematics"
+  ],
+  "easy_subjects": [
+    "world_religions",
+    "medical_genetics",
+    "management",
+    "miscellaneous",
+    "high_school_psychology",
+    "sociology",
+    "high_school_world_history",
+    "us_foreign_policy",
+    "marketing",
+    "high_school_government_and_politics"
+  ],
+  "groups": {
+    "all": {
+      "n_questions": 14042,
+      "ensemble_error": 0.3617718273750178,
+      "fp_error": 0.3524426719840479,
+      "fp_mean_entropy": 0.4978996884182919,
+      "fp_entropy_auroc_against_fp_errors": 0.8070633004762512,
+      "decompositions": {
+        "entropy": {
+          "TU_mean": 0.6644058661653016,
+          "AU_mean": 0.5609123692835839,
+          "EU_mean": 0.10349349688171766,
+          "EU_share_of_mean_TU": 0.1557684875346493,
+          "EU_wrong_mean": 0.14110272703205504,
+          "EU_right_mean": 0.08217516512946214,
+          "auroc_TU": 0.8019518764266272,
+          "auroc_AU": 0.801289477707275,
+          "auroc_EU": 0.7192326920136991
+        },
+        "variance": {
+          "TU_mean": 0.3613236796364919,
+          "AU_mean": 0.30286026035409663,
+          "EU_mean": 0.058463419282395304,
+          "EU_share_of_mean_TU": 0.16180345373769073,
+          "EU_wrong_mean": 0.08194288002874357,
+          "EU_right_mean": 0.04515437436034116,
+          "auroc_TU": 0.8024922595314952,
+          "auroc_AU": 0.8019378407870853,
+          "auroc_EU": 0.7258125295429345
+        }
+      }
+    },
+    "hard": {
+      "n_questions": 2322,
+      "ensemble_error": 0.6171403962101637,
+      "fp_error": 0.6192937123169682,
+      "fp_mean_entropy": 0.9469758560285354,
+      "fp_entropy_auroc_against_fp_errors": 0.6295099402765278,
+      "decompositions": {
+        "entropy": {
+          "TU_mean": 1.084372438483588,
+          "AU_mean": 0.9781807968355248,
+          "EU_mean": 0.10619164164806316,
+          "EU_share_of_mean_TU": 0.09792912276206878,
+          "EU_wrong_mean": 0.1098064690365586,
+          "EU_right_mean": 0.10036481639754127,
+          "auroc_TU": 0.6426620782660367,
+          "auroc_AU": 0.6419163585012446,
+          "auroc_EU": 0.5473300485031835
+        },
+        "variance": {
+          "TU_mean": 0.5996621248518162,
+          "AU_mean": 0.5424078216337489,
+          "EU_mean": 0.05725430321806732,
+          "EU_share_of_mean_TU": 0.09547760454641946,
+          "EU_wrong_mean": 0.059237225083985205,
+          "EU_right_mean": 0.05405798484477112,
+          "auroc_TU": 0.6409257286663312,
+          "auroc_AU": 0.6429768505035963,
+          "auroc_EU": 0.5442592530085868
+        }
+      }
+    },
+    "middle": {
+      "n_questions": 9053,
+      "ensemble_error": 0.35468905335247985,
+      "fp_error": 0.34264884568651277,
+      "fp_mean_entropy": 0.467149433160718,
+      "fp_entropy_auroc_against_fp_errors": 0.7813624288881442,
+      "decompositions": {
+        "entropy": {
+          "TU_mean": 0.650773003139234,
+          "AU_mean": 0.539631388905165,
+          "EU_mean": 0.111141614234069,
+          "EU_share_of_mean_TU": 0.17078399641340078,
+          "EU_wrong_mean": 0.1506313425410332,
+          "EU_right_mean": 0.08943645887739969,
+          "auroc_TU": 0.7762379854170836,
+          "auroc_AU": 0.7745027337237592,
+          "auroc_EU": 0.7122415767179984
+        },
+        "variance": {
+          "TU_mean": 0.35212405713891215,
+          "AU_mean": 0.2887225484907256,
+          "EU_mean": 0.06340150864818654,
+          "EU_share_of_mean_TU": 0.18005446479101195,
+          "EU_wrong_mean": 0.08872539007758422,
+          "EU_right_mean": 0.04948247693476717,
+          "auroc_TU": 0.7770952960291091,
+          "auroc_AU": 0.7755163454621657,
+          "auroc_EU": 0.7181341078590786
+        }
+      }
+    },
+    "easy": {
+      "n_questions": 2667,
+      "ensemble_error": 0.1634795650543682,
+      "fp_error": 0.15335583052118484,
+      "fp_mean_entropy": 0.21129571378605744,
+      "fp_entropy_auroc_against_fp_errors": 0.8660638295568487,
+      "decompositions": {
+        "entropy": {
+          "TU_mean": 0.3450417596980829,
+          "AU_mean": 0.2698585359840784,
+          "EU_mean": 0.0751832237140045,
+          "EU_share_of_mean_TU": 0.21789601287621255,
+          "EU_wrong_mean": 0.17378885847292075,
+          "EU_right_mean": 0.05591291589020912,
+          "auroc_TU": 0.8653214298932063,
+          "auroc_AU": 0.8626248565871231,
+          "auroc_EU": 0.8386199055017086
+        },
+        "variance": {
+          "TU_mean": 0.18504408184144386,
+          "AU_mean": 0.14229005720739446,
+          "EU_mean": 0.04275402463404941,
+          "EU_share_of_mean_TU": 0.23104778174253343,
+          "EU_wrong_mean": 0.10661848500354051,
+          "EU_right_mean": 0.030273117094337117,
+          "auroc_TU": 0.8674998663535914,
+          "auroc_AU": 0.864015807285991,
+          "auroc_EU": 0.8430014516056074
+        }
+      }
+    }
+  },
+  "difficulty_correlations": {
+    "entropy": {
+      "TU": {
+        "spearman_rho": -0.945017906169999,
+        "p_value_two_sided": 2.2642326966875e-28
+      },
+      "AU": {
+        "spearman_rho": -0.9400593088366196,
+        "p_value_two_sided": 2.2797808058815208e-27
+      },
+      "EU": {
+        "spearman_rho": -0.5029897425754787,
+        "p_value_two_sided": 6.673555392583911e-05
+      }
+    },
+    "variance": {
+      "TU": {
+        "spearman_rho": -0.9491338660480328,
+        "p_value_two_sided": 2.8122798922993277e-29
+      },
+      "AU": {
+        "spearman_rho": -0.9415501289499231,
+        "p_value_two_sided": 1.163069657124783e-27
+      },
+      "EU": {
+        "spearman_rho": -0.43894929596921933,
+        "p_value_two_sided": 0.0006361588447235037
+      }
+    }
+  }
+}

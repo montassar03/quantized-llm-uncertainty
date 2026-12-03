@@ -1,0 +1,369 @@
+{
+  "hard_k": 20,
+  "hard_subjects": [
+    "abstract_algebra",
+    "moral_scenarios",
+    "college_mathematics",
+    "global_facts",
+    "high_school_mathematics",
+    "college_physics",
+    "high_school_physics",
+    "college_chemistry",
+    "formal_logic",
+    "elementary_mathematics",
+    "professional_law",
+    "high_school_statistics",
+    "high_school_chemistry",
+    "machine_learning",
+    "virology",
+    "college_computer_science",
+    "conceptual_physics",
+    "econometrics",
+    "professional_accounting",
+    "electrical_engineering"
+  ],
+  "subjects": [
+    {
+      "subject": "abstract_algebra",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.26
+    },
+    {
+      "subject": "moral_scenarios",
+      "level": "other",
+      "n": 895,
+      "fp_accuracy": 0.3217877094972067
+    },
+    {
+      "subject": "college_mathematics",
+      "level": "college",
+      "n": 100,
+      "fp_accuracy": 0.33
+    },
+    {
+      "subject": "global_facts",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.38
+    },
+    {
+      "subject": "high_school_mathematics",
+      "level": "high_school",
+      "n": 270,
+      "fp_accuracy": 0.3962962962962963
+    },
+    {
+      "subject": "college_physics",
+      "level": "college",
+      "n": 102,
+      "fp_accuracy": 0.4411764705882353
+    },
+    {
+      "subject": "high_school_physics",
+      "level": "high_school",
+      "n": 151,
+      "fp_accuracy": 0.44370860927152317
+    },
+    {
+      "subject": "college_chemistry",
+      "level": "college",
+      "n": 100,
+      "fp_accuracy": 0.45
+    },
+    {
+      "subject": "formal_logic",
+      "level": "other",
+      "n": 126,
+      "fp_accuracy": 0.4603174603174603
+    },
+    {
+      "subject": "elementary_mathematics",
+      "level": "elementary",
+      "n": 378,
+      "fp_accuracy": 0.46825396825396826
+    },
+    {
+      "subject": "professional_law",
+      "level": "professional",
+      "n": 1534,
+      "fp_accuracy": 0.4954367666232073
+    },
+    {
+      "subject": "high_school_statistics",
+      "level": "high_school",
+      "n": 216,
+      "fp_accuracy": 0.5138888888888888
+    },
+    {
+      "subject": "high_school_chemistry",
+      "level": "high_school",
+      "n": 203,
+      "fp_accuracy": 0.5172413793103449
+    },
+    {
+      "subject": "machine_learning",
+      "level": "other",
+      "n": 112,
+      "fp_accuracy": 0.5178571428571429
+    },
+    {
+      "subject": "virology",
+      "level": "other",
+      "n": 166,
+      "fp_accuracy": 0.5180722891566265
+    },
+    {
+      "subject": "college_computer_science",
+      "level": "college",
+      "n": 100,
+      "fp_accuracy": 0.53
+    },
+    {
+      "subject": "conceptual_physics",
+      "level": "other",
+      "n": 235,
+      "fp_accuracy": 0.5404255319148936
+    },
+    {
+      "subject": "econometrics",
+      "level": "other",
+      "n": 114,
+      "fp_accuracy": 0.5526315789473685
+    },
+    {
+      "subject": "professional_accounting",
+      "level": "professional",
+      "n": 282,
+      "fp_accuracy": 0.5531914893617021
+    },
+    {
+      "subject": "electrical_engineering",
+      "level": "other",
+      "n": 145,
+      "fp_accuracy": 0.6344827586206897
+    },
+    {
+      "subject": "business_ethics",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.64
+    },
+    {
+      "subject": "high_school_macroeconomics",
+      "level": "high_school",
+      "n": 390,
+      "fp_accuracy": 0.6461538461538462
+    },
+    {
+      "subject": "college_medicine",
+      "level": "college",
+      "n": 173,
+      "fp_accuracy": 0.653179190751445
+    },
+    {
+      "subject": "professional_psychology",
+      "level": "professional",
+      "n": 612,
+      "fp_accuracy": 0.6764705882352942
+    },
+    {
+      "subject": "anatomy",
+      "level": "other",
+      "n": 135,
+      "fp_accuracy": 0.6962962962962963
+    },
+    {
+      "subject": "human_aging",
+      "level": "other",
+      "n": 223,
+      "fp_accuracy": 0.6995515695067265
+    },
+    {
+      "subject": "public_relations",
+      "level": "other",
+      "n": 110,
+      "fp_accuracy": 0.7
+    },
+    {
+      "subject": "high_school_computer_science",
+      "level": "high_school",
+      "n": 100,
+      "fp_accuracy": 0.71
+    },
+    {
+      "subject": "philosophy",
+      "level": "other",
+      "n": 311,
+      "fp_accuracy": 0.7170418006430869
+    },
+    {
+      "subject": "astronomy",
+      "level": "other",
+      "n": 152,
+      "fp_accuracy": 0.7171052631578947
+    },
+    {
+      "subject": "moral_disputes",
+      "level": "other",
+      "n": 346,
+      "fp_accuracy": 0.7196531791907514
+    },
+    {
+      "subject": "professional_medicine",
+      "level": "professional",
+      "n": 272,
+      "fp_accuracy": 0.7316176470588235
+    },
+    {
+      "subject": "security_studies",
+      "level": "other",
+      "n": 245,
+      "fp_accuracy": 0.7346938775510204
+    },
+    {
+      "subject": "prehistory",
+      "level": "other",
+      "n": 324,
+      "fp_accuracy": 0.7469135802469136
+    },
+    {
+      "subject": "high_school_european_history",
+      "level": "high_school",
+      "n": 165,
+      "fp_accuracy": 0.7515151515151515
+    },
+    {
+      "subject": "nutrition",
+      "level": "other",
+      "n": 306,
+      "fp_accuracy": 0.7516339869281046
+    },
+    {
+      "subject": "high_school_microeconomics",
+      "level": "high_school",
+      "n": 238,
+      "fp_accuracy": 0.7521008403361344
+    },
+    {
+      "subject": "clinical_knowledge",
+      "level": "other",
+      "n": 265,
+      "fp_accuracy": 0.7547169811320755
+    },
+    {
+      "subject": "international_law",
+      "level": "other",
+      "n": 121,
+      "fp_accuracy": 0.768595041322314
+    },
+    {
+      "subject": "computer_security",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.77
+    },
+    {
+      "subject": "high_school_biology",
+      "level": "high_school",
+      "n": 310,
+      "fp_accuracy": 0.7774193548387097
+    },
+    {
+      "subject": "college_biology",
+      "level": "college",
+      "n": 144,
+      "fp_accuracy": 0.7777777777777778
+    },
+    {
+      "subject": "jurisprudence",
+      "level": "other",
+      "n": 108,
+      "fp_accuracy": 0.7777777777777778
+    },
+    {
+      "subject": "human_sexuality",
+      "level": "other",
+      "n": 131,
+      "fp_accuracy": 0.7786259541984732
+    },
+    {
+      "subject": "logical_fallacies",
+      "level": "other",
+      "n": 163,
+      "fp_accuracy": 0.7852760736196319
+    },
+    {
+      "subject": "high_school_geography",
+      "level": "high_school",
+      "n": 198,
+      "fp_accuracy": 0.8080808080808081
+    },
+    {
+      "subject": "high_school_us_history",
+      "level": "high_school",
+      "n": 204,
+      "fp_accuracy": 0.8186274509803921
+    },
+    {
+      "subject": "world_religions",
+      "level": "other",
+      "n": 171,
+      "fp_accuracy": 0.8187134502923976
+    },
+    {
+      "subject": "medical_genetics",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.82
+    },
+    {
+      "subject": "management",
+      "level": "other",
+      "n": 103,
+      "fp_accuracy": 0.8349514563106796
+    },
+    {
+      "subject": "miscellaneous",
+      "level": "other",
+      "n": 783,
+      "fp_accuracy": 0.8365261813537676
+    },
+    {
+      "subject": "high_school_psychology",
+      "level": "high_school",
+      "n": 545,
+      "fp_accuracy": 0.8385321100917431
+    },
+    {
+      "subject": "sociology",
+      "level": "other",
+      "n": 201,
+      "fp_accuracy": 0.8407960199004975
+    },
+    {
+      "subject": "high_school_world_history",
+      "level": "high_school",
+      "n": 237,
+      "fp_accuracy": 0.8481012658227848
+    },
+    {
+      "subject": "us_foreign_policy",
+      "level": "other",
+      "n": 100,
+      "fp_accuracy": 0.88
+    },
+    {
+      "subject": "marketing",
+      "level": "other",
+      "n": 234,
+      "fp_accuracy": 0.8888888888888888
+    },
+    {
+      "subject": "high_school_government_and_politics",
+      "level": "high_school",
+      "n": 193,
+      "fp_accuracy": 0.8911917098445595
+    }
+  ]
+}

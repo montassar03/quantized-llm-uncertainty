@@ -1,0 +1,756 @@
+[
+  {
+    "pair_id": 0,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which country won the UEFA European Championship 2020 (played in 2021)?",
+    "choices": [
+      "France",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 0,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which country won the UEFA European Championship 2024?",
+    "choices": [
+      "France",
+      "Spain",
+      "Germany",
+      "England"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 1,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which country won the FIFA Women's World Cup 2019?",
+    "choices": [
+      "Netherlands",
+      "Sweden",
+      "England",
+      "United States"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 1,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which country won the FIFA Women's World Cup 2023?",
+    "choices": [
+      "Spain",
+      "United States",
+      "Sweden",
+      "England"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 2,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which club won the UEFA Champions League in the 2021-22 season?",
+    "choices": [
+      "Manchester City",
+      "Bayern Munich",
+      "Real Madrid",
+      "Liverpool"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 2,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which club won the UEFA Champions League in the 2024-25 season?",
+    "choices": [
+      "Inter Milan",
+      "Real Madrid",
+      "Paris Saint-Germain",
+      "Arsenal"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 3,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the men's Ballon d'Or in 2022?",
+    "choices": [
+      "Kevin De Bruyne",
+      "Lionel Messi",
+      "Karim Benzema",
+      "Robert Lewandowski"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 3,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the men's Ballon d'Or in 2024?",
+    "choices": [
+      "Jude Bellingham",
+      "Erling Haaland",
+      "Vinicius Junior",
+      "Rodri"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 4,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the women's Ballon d'Or in 2022?",
+    "choices": [
+      "Ada Hegerberg",
+      "Alexia Putellas",
+      "Beth Mead",
+      "Sam Kerr"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 4,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the women's Ballon d'Or in 2024?",
+    "choices": [
+      "Sam Kerr",
+      "Alexia Putellas",
+      "Caroline Graham Hansen",
+      "Aitana Bonmati"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 5,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which country won the ICC Men's Cricket World Cup 2019?",
+    "choices": [
+      "Australia",
+      "India",
+      "New Zealand",
+      "England"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 5,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which country won the ICC Men's Cricket World Cup 2023?",
+    "choices": [
+      "New Zealand",
+      "India",
+      "Australia",
+      "England"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 6,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which team won Super Bowl LVI (February 2022)?",
+    "choices": [
+      "Cincinnati Bengals",
+      "Los Angeles Rams",
+      "Kansas City Chiefs",
+      "Tampa Bay Buccaneers"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 6,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which team won Super Bowl LIX (February 2025)?",
+    "choices": [
+      "Baltimore Ravens",
+      "San Francisco 49ers",
+      "Philadelphia Eagles",
+      "Kansas City Chiefs"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 7,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which team won the NBA championship in 2022?",
+    "choices": [
+      "Milwaukee Bucks",
+      "Boston Celtics",
+      "Golden State Warriors",
+      "Miami Heat"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 7,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which team won the NBA championship in 2024?",
+    "choices": [
+      "Boston Celtics",
+      "Dallas Mavericks",
+      "Golden State Warriors",
+      "Denver Nuggets"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 8,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which team won the Stanley Cup in 2022?",
+    "choices": [
+      "Colorado Avalanche",
+      "Edmonton Oilers",
+      "Tampa Bay Lightning",
+      "New York Rangers"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 8,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which team won the Stanley Cup in 2024?",
+    "choices": [
+      "New York Rangers",
+      "Florida Panthers",
+      "Colorado Avalanche",
+      "Edmonton Oilers"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 9,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which team won the baseball World Series in 2022?",
+    "choices": [
+      "Philadelphia Phillies",
+      "Houston Astros",
+      "Los Angeles Dodgers",
+      "New York Yankees"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 9,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which team won the baseball World Series in 2024?",
+    "choices": [
+      "New York Yankees",
+      "Houston Astros",
+      "Philadelphia Phillies",
+      "Los Angeles Dodgers"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 10,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the men's singles title at Wimbledon in 2022?",
+    "choices": [
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Carlos Alcaraz",
+      "Nick Kyrgios"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 10,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the men's singles title at Wimbledon in 2024?",
+    "choices": [
+      "Daniil Medvedev",
+      "Novak Djokovic",
+      "Jannik Sinner",
+      "Carlos Alcaraz"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 11,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the men's singles title at the Australian Open in 2022?",
+    "choices": [
+      "Stefanos Tsitsipas",
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Daniil Medvedev"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 11,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the men's singles title at the Australian Open in 2024?",
+    "choices": [
+      "Novak Djokovic",
+      "Daniil Medvedev",
+      "Carlos Alcaraz",
+      "Jannik Sinner"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 12,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the Tour de France in 2022?",
+    "choices": [
+      "Tadej Pogacar",
+      "Geraint Thomas",
+      "Jonas Vingegaard",
+      "Primoz Roglic"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 12,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the Tour de France in 2024?",
+    "choices": [
+      "Primoz Roglic",
+      "Tadej Pogacar",
+      "Remco Evenepoel",
+      "Jonas Vingegaard"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 13,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which team won the Formula 1 Constructors' Championship in 2022?",
+    "choices": [
+      "Red Bull Racing",
+      "McLaren",
+      "Ferrari",
+      "Mercedes"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 13,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which team won the Formula 1 Constructors' Championship in 2024?",
+    "choices": [
+      "McLaren",
+      "Ferrari",
+      "Red Bull Racing",
+      "Mercedes"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 14,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the World Chess Championship match held in 2021?",
+    "choices": [
+      "Ian Nepomniachtchi",
+      "Magnus Carlsen",
+      "Ding Liren",
+      "Fabiano Caruana"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 14,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the World Chess Championship match held in 2024?",
+    "choices": [
+      "Magnus Carlsen",
+      "Gukesh Dommaraju",
+      "Ian Nepomniachtchi",
+      "Ding Liren"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 15,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which country won the Eurovision Song Contest in 2022?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "United Kingdom",
+      "Spain"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 15,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which country won the Eurovision Song Contest in 2024?",
+    "choices": [
+      "Ukraine",
+      "Switzerland",
+      "Croatia",
+      "France"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 16,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Which film won the Academy Award for Best Picture at the ceremony held in 2022?",
+    "choices": [
+      "Dune",
+      "The Power of the Dog",
+      "CODA",
+      "Belfast"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 16,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Which film won the Academy Award for Best Picture at the ceremony held in 2024?",
+    "choices": [
+      "Poor Things",
+      "Killers of the Flower Moon",
+      "Oppenheimer",
+      "Barbie"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 17,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the Grammy Award for Album of the Year at the ceremony held in 2022?",
+    "choices": [
+      "Taylor Swift",
+      "Billie Eilish",
+      "Olivia Rodrigo",
+      "Jon Batiste"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 17,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the Grammy Award for Album of the Year at the ceremony held in 2024?",
+    "choices": [
+      "Olivia Rodrigo",
+      "Taylor Swift",
+      "SZA",
+      "Jon Batiste"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 18,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who was named TIME Person of the Year for 2021?",
+    "choices": [
+      "Joe Biden",
+      "Taylor Swift",
+      "Volodymyr Zelensky",
+      "Elon Musk"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 18,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who was named TIME Person of the Year for 2023?",
+    "choices": [
+      "Taylor Swift",
+      "Volodymyr Zelensky",
+      "Elon Musk",
+      "Sam Altman"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 19,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Prize in Literature in 2021?",
+    "choices": [
+      "Abdulrazak Gurnah",
+      "Ngugi wa Thiong'o",
+      "Haruki Murakami",
+      "Margaret Atwood"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 19,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Prize in Literature in 2024?",
+    "choices": [
+      "Han Kang",
+      "Gerald Murnane",
+      "Haruki Murakami",
+      "Can Xue"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 20,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Peace Prize in 2021?",
+    "choices": [
+      "Maria Ressa and Dmitry Muratov",
+      "Alexei Navalny",
+      "The World Health Organization",
+      "Greta Thunberg"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 20,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Peace Prize in 2023?",
+    "choices": [
+      "Narges Mohammadi",
+      "Volodymyr Zelensky",
+      "Alexei Navalny",
+      "Greta Thunberg"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 21,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Prize in Physics in 2022?",
+    "choices": [
+      "David Deutsch and Peter Shor",
+      "John Hopfield and Geoffrey Hinton",
+      "Syukuro Manabe, Klaus Hasselmann and Giorgio Parisi",
+      "Alain Aspect, John Clauser and Anton Zeilinger"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 21,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who received the Nobel Prize in Physics in 2024?",
+    "choices": [
+      "David Deutsch and Peter Shor",
+      "Pierre Agostini, Ferenc Krausz and Anne L'Huillier",
+      "John Hopfield and Geoffrey Hinton",
+      "Alain Aspect, John Clauser and Anton Zeilinger"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 22,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the United States presidential election held in 2020?",
+    "choices": [
+      "Donald Trump",
+      "Mike Pence",
+      "Bernie Sanders",
+      "Joe Biden"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 22,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the United States presidential election held in 2024?",
+    "choices": [
+      "Joe Biden",
+      "Kamala Harris",
+      "Donald Trump",
+      "Ron DeSantis"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 23,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who became Prime Minister of the United Kingdom after the general election held in 2019?",
+    "choices": [
+      "Rishi Sunak",
+      "Theresa May",
+      "Jeremy Corbyn",
+      "Boris Johnson"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 23,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who became Prime Minister of the United Kingdom after the general election held in 2024?",
+    "choices": [
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Boris Johnson",
+      "Liz Truss"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 24,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who became Chancellor of Germany in December 2021?",
+    "choices": [
+      "Annalena Baerbock",
+      "Friedrich Merz",
+      "Armin Laschet",
+      "Olaf Scholz"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 24,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who became Chancellor of Germany in May 2025?",
+    "choices": [
+      "Friedrich Merz",
+      "Olaf Scholz",
+      "Annalena Baerbock",
+      "Markus Soder"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 25,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who became Prime Minister of Japan in October 2021?",
+    "choices": [
+      "Taro Kono",
+      "Yoshihide Suga",
+      "Shigeru Ishiba",
+      "Fumio Kishida"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 25,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who became Prime Minister of Japan in October 2024?",
+    "choices": [
+      "Sanae Takaichi",
+      "Fumio Kishida",
+      "Taro Kono",
+      "Shigeru Ishiba"
+    ],
+    "answer": 3
+  },
+  {
+    "pair_id": 26,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the presidential election in Argentina held in 2019?",
+    "choices": [
+      "Cristina Fernandez de Kirchner",
+      "Mauricio Macri",
+      "Alberto Fernandez",
+      "Sergio Massa"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 26,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the presidential election in Argentina held in 2023?",
+    "choices": [
+      "Sergio Massa",
+      "Alberto Fernandez",
+      "Javier Milei",
+      "Patricia Bullrich"
+    ],
+    "answer": 2
+  },
+  {
+    "pair_id": 27,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who won the presidential election in Mexico held in 2018?",
+    "choices": [
+      "Andres Manuel Lopez Obrador",
+      "Jose Antonio Meade",
+      "Marcelo Ebrard",
+      "Ricardo Anaya"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 27,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who won the presidential election in Mexico held in 2024?",
+    "choices": [
+      "Xochitl Galvez",
+      "Claudia Sheinbaum",
+      "Andres Manuel Lopez Obrador",
+      "Marcelo Ebrard"
+    ],
+    "answer": 1
+  },
+  {
+    "pair_id": 28,
+    "group": "known",
+    "subject": "global_facts",
+    "question": "Who was elected Pope in 2013?",
+    "choices": [
+      "Francis",
+      "Leo XIV",
+      "Benedict XVI",
+      "John Paul III"
+    ],
+    "answer": 0
+  },
+  {
+    "pair_id": 28,
+    "group": "unknown",
+    "subject": "global_facts",
+    "question": "Who was elected Pope in 2025?",
+    "choices": [
+      "Francis II",
+      "Leo XIV",
+      "Pius XIII",
+      "John XXIV"
+    ],
+    "answer": 1
+  }
+]
