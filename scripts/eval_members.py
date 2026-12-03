@@ -21,7 +21,7 @@ from quantization.lpe_bsr import make_member, save_original_weights
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True, help="path to the model folder")
-    parser.add_argument("--mode", default="bsr", choices=["bsr", "rtn", "gptq_sr"])
+    parser.add_argument("--mode", default="bsr", choices=["bsr", "rtn", "gptq_sr", "rot_rtn" ])
     parser.add_argument("--bits", type=int, default=5)
     parser.add_argument("--seed-start", type=int, default=1)
     parser.add_argument("--num-seeds", type=int, default=1)
@@ -50,12 +50,15 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(args.model, dtype=dtype, device_map="cuda")
     model.eval()
     originals = save_original_weights(model, device=args.originals_device)
-
+    if args.mode == "rot_rtn":
+        from quantization.rotation import make_rotation_member, save_rotation_extras
+        extras = save_rotation_extras(model)
     calib = None
     if args.mode == "gptq_sr":
         from quantization.calibration import get_wikitext2_calibration
         from quantization.gptq_sr import make_gptq_member
         calib = get_wikitext2_calibration(tokenizer, args.calib_samples, args.calib_seq_len, args.calib_seed)
+    
 
     dataset = load_mmlu(limit=args.limit)
     labels = np.array(dataset["answer"])
@@ -64,6 +67,8 @@ def main():
         t0 = time.time()
         if args.mode == "gptq_sr":
             make_gptq_member(model, originals, calib, bits=args.bits, mode="sr", seed=seed)
+        elif args.mode == "rot_rtn":
+            make_rotation_member(model, originals, extras, bits=args.bits, seed=seed, rounding="rtn")
         else:
             make_member(model, originals, bits=args.bits, mode=args.mode, seed=seed)
         t_quant = time.time() - t0
@@ -87,6 +92,9 @@ def main():
             metrics.update({"calib": "wikitext2", "calib_samples": args.calib_samples,
                             "calib_seq_len": args.calib_seq_len, "calib_seed": args.calib_seed,
                             "act_order": True, "true_sequential": True})
+        if args.mode == "rot_rtn":
+            metrics.update({"rotation": "quarot_style", "residual": "random_hadamard",
+                            "vo_heads": True, "online_o": True, "online_down": True})
         member_dir = out_dir / f"seed_{seed:02d}"
         member_dir.mkdir(parents=True, exist_ok=True)
         np.savez(member_dir / "probs.npz", probs=probs, labels=labels, mass=mass,

@@ -1,0 +1,21 @@
+{
+  "mode": "rot_rtn",
+  "bits": 5,
+  "seed": 7,
+  "dtype": "fp32",
+  "batch_size": 8,
+  "n_questions": 14042,
+  "accuracy": 0.6300384560603902,
+  "error": 0.3699615439396098,
+  "nll": 1.0967340469360352,
+  "ece": 0.16995628608324098,
+  "mean_mass_on_ABCD": 0.9953494668006897,
+  "min_mass_on_ABCD": 0.14746743440628052,
+  "seconds_quantize": 10.2,
+  "seconds_total": 1648.0,
+  "rotation": "quarot_style",
+  "residual": "random_hadamard",
+  "vo_heads": true,
+  "online_o": true,
+  "online_down": true
+}
