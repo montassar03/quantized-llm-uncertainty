@@ -15,16 +15,12 @@ def entropy(p, axis=-1):
 
 
 def decompose_entropy(P):
-    """TU = H[p_bar], AU = mean_m H[p_m], EU = TU - AU = mutual information.
-    (Houlsby et al. 2011; Depeweg et al. 2018)"""
     tu = entropy(P.mean(0))
     au = entropy(P).mean(0)
     return {"TU": tu, "AU": au, "EU": tu - au}
 
 
 def decompose_variance(P):
-    """Law of total variance on the one-hot label (Sale et al. 2023):
-    TU = sum_k p_bar_k (1 - p_bar_k), AU = mean_m sum_k p_mk (1 - p_mk), EU = sum_k Var_m[p_mk]."""
     p_bar = P.mean(0)
     tu = (p_bar * (1 - p_bar)).sum(-1)
     au = (P * (1 - P)).sum(-1).mean(0)

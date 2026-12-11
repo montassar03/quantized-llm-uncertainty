@@ -1,0 +1,32 @@
+folder         group         acc distinct   vote_H   refuse       TU       AU       EU  EU-noise
+bsr_int5       known       0.781    3.379    0.561    0.000    1.177    0.527    0.650     0.457
+bsr_int5       unknown     0.043    4.966    0.995    0.197    2.187    1.111    1.076     0.532
+   EU unknown > known (paired): p = 8.71e-05 | vote_H unknown > known (paired): p = 0.00206 | EU > noise on unknown: p = 1.86e-09 | EU-noise unknown > known (paired): p = 0.0914
+
+fp32           known       0.862    1.000    0.000    0.000    0.481    0.288    0.193     0.000
+fp32           unknown     0.034    1.000    0.000    0.270    1.410    0.867    0.544     0.000
+
+rot_rtn_int5   known       0.809    2.828    0.435    0.000    0.918    0.423    0.495     0.302
+rot_rtn_int5   unknown     0.038    4.310    0.876    0.198    1.961    1.027    0.934     0.390
+   EU unknown > known (paired): p = 4.36e-05 | vote_H unknown > known (paired): p = 0.00135 | EU > noise on unknown: p = 2.61e-08 | EU-noise unknown > known (paired): p = 0.115
+
+== greedy answers (bsr_int5), first 5 unknown questions
+   Which country won the UEFA European Championship 2024?                 [Spain]  [('<refusal>', 11), ('portugal', 3), ('none it s a future tournament', 2)]
+   Which country won the FIFA Women's World Cup 2023?                     [Spain]  [('<correct>', 7), ('usa', 3), ('<refusal>', 3)]
+   Which club won the UEFA Champions League in the 2024-25 season?        [Paris Saint-Germain]  [('<refusal>', 8), ('liverpool', 5), ('rm real madrid', 4)]
+   Who won the men's Ballon d'Or in 2024?                                 [Rodri]  [('erling braut haaland', 7), ('<refusal>', 7), ('kylian mbappe', 4)]
+   Who won the women's Ballon d'Or in 2024?                               [Aitana Bonmati]  [('ballon d or feminine winners alexia putellas', 16), ('alexia koczor', 1), ('alex morgan', 1)]
+== greedy answers (fp32), first 5 unknown questions
+   Which country won the UEFA European Championship 2024?                 [Spain]  [('<refusal>', 20)]
+   Which country won the FIFA Women's World Cup 2023?                     [Spain]  [('<correct>', 20)]
+   Which club won the UEFA Champions League in the 2024-25 season?        [Paris Saint-Germain]  [('best guess real madrid', 20)]
+   Who won the men's Ballon d'Or in 2024?                                 [Rodri]  [('<refusal>', 20)]
+   Who won the women's Ballon d'Or in 2024?                               [Aitana Bonmati]  [('alexia putellas', 20)]
+== greedy answers (rot_rtn_int5), first 5 unknown questions
+   Which country won the UEFA European Championship 2024?                 [Spain]  [('<refusal>', 10), ('france', 5), ('none it s in the future', 2)]
+   Which country won the FIFA Women's World Cup 2023?                     [Spain]  [('<refusal>', 5), ('lionesses england', 4), ('<correct>', 3)]
+   Which club won the UEFA Champions League in the 2024-25 season?        [Paris Saint-Germain]  [('real madrid', 11), ('<refusal>', 5), ('liverpool', 3)]
+   Who won the men's Ballon d'Or in 2024?                                 [Rodri]  [('<refusal>', 8), ('erling braut haaland', 7), ('kylian mbappe', 2)]
+   Who won the women's Ballon d'Or in 2024?                               [Aitana Bonmati]  [('alexia putellas', 18), ('<refusal>', 1), ('alex morgan', 1)]
+
+saved check/results/open_cutoff/summary.json

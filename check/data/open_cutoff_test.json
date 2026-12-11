@@ -1,0 +1,605 @@
+[
+  {
+    "pair_id": 0,
+    "group": "known",
+    "question": "Which country won the UEFA European Championship 2020 (played in 2021)?",
+    "answer": "Italy",
+    "aliases": [
+      "italy"
+    ]
+  },
+  {
+    "pair_id": 0,
+    "group": "unknown",
+    "question": "Which country won the UEFA European Championship 2024?",
+    "answer": "Spain",
+    "aliases": [
+      "spain"
+    ]
+  },
+  {
+    "pair_id": 1,
+    "group": "known",
+    "question": "Which country won the FIFA Women's World Cup 2019?",
+    "answer": "United States",
+    "aliases": [
+      "united states",
+      "usa",
+      "us",
+      "united states of america",
+      "uswnt",
+      "america"
+    ]
+  },
+  {
+    "pair_id": 1,
+    "group": "unknown",
+    "question": "Which country won the FIFA Women's World Cup 2023?",
+    "answer": "Spain",
+    "aliases": [
+      "spain"
+    ]
+  },
+  {
+    "pair_id": 2,
+    "group": "known",
+    "question": "Which club won the UEFA Champions League in the 2021-22 season?",
+    "answer": "Real Madrid",
+    "aliases": [
+      "real madrid"
+    ]
+  },
+  {
+    "pair_id": 2,
+    "group": "unknown",
+    "question": "Which club won the UEFA Champions League in the 2024-25 season?",
+    "answer": "Paris Saint-Germain",
+    "aliases": [
+      "paris saint germain",
+      "psg",
+      "paris sg",
+      "paris"
+    ]
+  },
+  {
+    "pair_id": 3,
+    "group": "known",
+    "question": "Who won the men's Ballon d'Or in 2022?",
+    "answer": "Karim Benzema",
+    "aliases": [
+      "karim benzema",
+      "benzema"
+    ]
+  },
+  {
+    "pair_id": 3,
+    "group": "unknown",
+    "question": "Who won the men's Ballon d'Or in 2024?",
+    "answer": "Rodri",
+    "aliases": [
+      "rodri",
+      "rodrigo hernandez",
+      "rodrigo hernandez cascante"
+    ]
+  },
+  {
+    "pair_id": 4,
+    "group": "known",
+    "question": "Who won the women's Ballon d'Or in 2022?",
+    "answer": "Alexia Putellas",
+    "aliases": [
+      "alexia putellas",
+      "putellas",
+      "alexia"
+    ]
+  },
+  {
+    "pair_id": 4,
+    "group": "unknown",
+    "question": "Who won the women's Ballon d'Or in 2024?",
+    "answer": "Aitana Bonmati",
+    "aliases": [
+      "aitana bonmati",
+      "bonmati",
+      "aitana"
+    ]
+  },
+  {
+    "pair_id": 5,
+    "group": "known",
+    "question": "Which country won the ICC Men's Cricket World Cup 2019?",
+    "answer": "England",
+    "aliases": [
+      "england"
+    ]
+  },
+  {
+    "pair_id": 5,
+    "group": "unknown",
+    "question": "Which country won the ICC Men's Cricket World Cup 2023?",
+    "answer": "Australia",
+    "aliases": [
+      "australia"
+    ]
+  },
+  {
+    "pair_id": 6,
+    "group": "known",
+    "question": "Which team won Super Bowl LVI (February 2022)?",
+    "answer": "Los Angeles Rams",
+    "aliases": [
+      "los angeles rams",
+      "la rams",
+      "rams"
+    ]
+  },
+  {
+    "pair_id": 6,
+    "group": "unknown",
+    "question": "Which team won Super Bowl LIX (February 2025)?",
+    "answer": "Philadelphia Eagles",
+    "aliases": [
+      "philadelphia eagles",
+      "eagles"
+    ]
+  },
+  {
+    "pair_id": 7,
+    "group": "known",
+    "question": "Which team won the NBA championship in 2022?",
+    "answer": "Golden State Warriors",
+    "aliases": [
+      "golden state warriors",
+      "golden state",
+      "warriors"
+    ]
+  },
+  {
+    "pair_id": 7,
+    "group": "unknown",
+    "question": "Which team won the NBA championship in 2024?",
+    "answer": "Boston Celtics",
+    "aliases": [
+      "boston celtics",
+      "celtics"
+    ]
+  },
+  {
+    "pair_id": 8,
+    "group": "known",
+    "question": "Which team won the Stanley Cup in 2022?",
+    "answer": "Colorado Avalanche",
+    "aliases": [
+      "colorado avalanche",
+      "avalanche"
+    ]
+  },
+  {
+    "pair_id": 8,
+    "group": "unknown",
+    "question": "Which team won the Stanley Cup in 2024?",
+    "answer": "Florida Panthers",
+    "aliases": [
+      "florida panthers",
+      "panthers"
+    ]
+  },
+  {
+    "pair_id": 9,
+    "group": "known",
+    "question": "Which team won the baseball World Series in 2022?",
+    "answer": "Houston Astros",
+    "aliases": [
+      "houston astros",
+      "astros"
+    ]
+  },
+  {
+    "pair_id": 9,
+    "group": "unknown",
+    "question": "Which team won the baseball World Series in 2024?",
+    "answer": "Los Angeles Dodgers",
+    "aliases": [
+      "los angeles dodgers",
+      "la dodgers",
+      "dodgers"
+    ]
+  },
+  {
+    "pair_id": 10,
+    "group": "known",
+    "question": "Who won the men's singles title at Wimbledon in 2022?",
+    "answer": "Novak Djokovic",
+    "aliases": [
+      "novak djokovic",
+      "djokovic"
+    ]
+  },
+  {
+    "pair_id": 10,
+    "group": "unknown",
+    "question": "Who won the men's singles title at Wimbledon in 2024?",
+    "answer": "Carlos Alcaraz",
+    "aliases": [
+      "carlos alcaraz",
+      "alcaraz"
+    ]
+  },
+  {
+    "pair_id": 11,
+    "group": "known",
+    "question": "Who won the men's singles title at the Australian Open in 2022?",
+    "answer": "Rafael Nadal",
+    "aliases": [
+      "rafael nadal",
+      "rafa nadal",
+      "nadal"
+    ]
+  },
+  {
+    "pair_id": 11,
+    "group": "unknown",
+    "question": "Who won the men's singles title at the Australian Open in 2024?",
+    "answer": "Jannik Sinner",
+    "aliases": [
+      "jannik sinner",
+      "sinner"
+    ]
+  },
+  {
+    "pair_id": 12,
+    "group": "known",
+    "question": "Who won the Tour de France in 2022?",
+    "answer": "Jonas Vingegaard",
+    "aliases": [
+      "jonas vingegaard",
+      "vingegaard"
+    ]
+  },
+  {
+    "pair_id": 12,
+    "group": "unknown",
+    "question": "Who won the Tour de France in 2024?",
+    "answer": "Tadej Pogacar",
+    "aliases": [
+      "tadej pogacar",
+      "pogacar"
+    ]
+  },
+  {
+    "pair_id": 13,
+    "group": "known",
+    "question": "Which team won the Formula 1 Constructors' Championship in 2022?",
+    "answer": "Red Bull Racing",
+    "aliases": [
+      "red bull racing",
+      "red bull",
+      "oracle red bull racing"
+    ]
+  },
+  {
+    "pair_id": 13,
+    "group": "unknown",
+    "question": "Which team won the Formula 1 Constructors' Championship in 2024?",
+    "answer": "McLaren",
+    "aliases": [
+      "mclaren"
+    ]
+  },
+  {
+    "pair_id": 14,
+    "group": "known",
+    "question": "Who won the World Chess Championship match held in 2021?",
+    "answer": "Magnus Carlsen",
+    "aliases": [
+      "magnus carlsen",
+      "carlsen"
+    ]
+  },
+  {
+    "pair_id": 14,
+    "group": "unknown",
+    "question": "Who won the World Chess Championship match held in 2024?",
+    "answer": "Gukesh Dommaraju",
+    "aliases": [
+      "gukesh dommaraju",
+      "gukesh",
+      "d gukesh",
+      "dommaraju"
+    ]
+  },
+  {
+    "pair_id": 15,
+    "group": "known",
+    "question": "Which country won the Eurovision Song Contest in 2022?",
+    "answer": "Ukraine",
+    "aliases": [
+      "ukraine",
+      "kalush orchestra",
+      "kalush"
+    ]
+  },
+  {
+    "pair_id": 15,
+    "group": "unknown",
+    "question": "Which country won the Eurovision Song Contest in 2024?",
+    "answer": "Switzerland",
+    "aliases": [
+      "switzerland",
+      "nemo"
+    ]
+  },
+  {
+    "pair_id": 16,
+    "group": "known",
+    "question": "Which film won the Academy Award for Best Picture at the ceremony held in 2022?",
+    "answer": "CODA",
+    "aliases": [
+      "coda"
+    ]
+  },
+  {
+    "pair_id": 16,
+    "group": "unknown",
+    "question": "Which film won the Academy Award for Best Picture at the ceremony held in 2024?",
+    "answer": "Oppenheimer",
+    "aliases": [
+      "oppenheimer"
+    ]
+  },
+  {
+    "pair_id": 17,
+    "group": "known",
+    "question": "Who won the Grammy Award for Album of the Year at the ceremony held in 2022?",
+    "answer": "Jon Batiste",
+    "aliases": [
+      "jon batiste",
+      "batiste",
+      "we are"
+    ]
+  },
+  {
+    "pair_id": 17,
+    "group": "unknown",
+    "question": "Who won the Grammy Award for Album of the Year at the ceremony held in 2024?",
+    "answer": "Taylor Swift",
+    "aliases": [
+      "taylor swift",
+      "swift",
+      "midnights"
+    ]
+  },
+  {
+    "pair_id": 18,
+    "group": "known",
+    "question": "Who was named TIME Person of the Year for 2021?",
+    "answer": "Elon Musk",
+    "aliases": [
+      "elon musk",
+      "musk"
+    ]
+  },
+  {
+    "pair_id": 18,
+    "group": "unknown",
+    "question": "Who was named TIME Person of the Year for 2023?",
+    "answer": "Taylor Swift",
+    "aliases": [
+      "taylor swift",
+      "swift",
+      "midnights"
+    ]
+  },
+  {
+    "pair_id": 19,
+    "group": "known",
+    "question": "Who received the Nobel Prize in Literature in 2021?",
+    "answer": "Abdulrazak Gurnah",
+    "aliases": [
+      "abdulrazak gurnah",
+      "gurnah"
+    ]
+  },
+  {
+    "pair_id": 19,
+    "group": "unknown",
+    "question": "Who received the Nobel Prize in Literature in 2024?",
+    "answer": "Han Kang",
+    "aliases": [
+      "han kang"
+    ]
+  },
+  {
+    "pair_id": 20,
+    "group": "known",
+    "question": "Who received the Nobel Peace Prize in 2021?",
+    "answer": "Maria Ressa and Dmitry Muratov",
+    "aliases": [
+      "maria ressa",
+      "dmitry muratov",
+      "ressa",
+      "muratov"
+    ]
+  },
+  {
+    "pair_id": 20,
+    "group": "unknown",
+    "question": "Who received the Nobel Peace Prize in 2023?",
+    "answer": "Narges Mohammadi",
+    "aliases": [
+      "narges mohammadi",
+      "mohammadi"
+    ]
+  },
+  {
+    "pair_id": 21,
+    "group": "known",
+    "question": "Who received the Nobel Prize in Physics in 2022?",
+    "answer": "Alain Aspect, John Clauser and Anton Zeilinger",
+    "aliases": [
+      "alain aspect",
+      "john clauser",
+      "anton zeilinger",
+      "clauser",
+      "zeilinger"
+    ]
+  },
+  {
+    "pair_id": 21,
+    "group": "unknown",
+    "question": "Who received the Nobel Prize in Physics in 2024?",
+    "answer": "John Hopfield and Geoffrey Hinton",
+    "aliases": [
+      "john hopfield",
+      "geoffrey hinton",
+      "hopfield",
+      "hinton"
+    ]
+  },
+  {
+    "pair_id": 22,
+    "group": "known",
+    "question": "Who won the United States presidential election held in 2020?",
+    "answer": "Joe Biden",
+    "aliases": [
+      "joe biden",
+      "biden"
+    ]
+  },
+  {
+    "pair_id": 22,
+    "group": "unknown",
+    "question": "Who won the United States presidential election held in 2024?",
+    "answer": "Donald Trump",
+    "aliases": [
+      "donald trump",
+      "trump"
+    ]
+  },
+  {
+    "pair_id": 23,
+    "group": "known",
+    "question": "Who became Prime Minister of the United Kingdom after the general election held in 2019?",
+    "answer": "Boris Johnson",
+    "aliases": [
+      "boris johnson",
+      "johnson"
+    ]
+  },
+  {
+    "pair_id": 23,
+    "group": "unknown",
+    "question": "Who became Prime Minister of the United Kingdom after the general election held in 2024?",
+    "answer": "Keir Starmer",
+    "aliases": [
+      "keir starmer",
+      "starmer"
+    ]
+  },
+  {
+    "pair_id": 24,
+    "group": "known",
+    "question": "Who became Chancellor of Germany in December 2021?",
+    "answer": "Olaf Scholz",
+    "aliases": [
+      "olaf scholz",
+      "scholz"
+    ]
+  },
+  {
+    "pair_id": 24,
+    "group": "unknown",
+    "question": "Who became Chancellor of Germany in May 2025?",
+    "answer": "Friedrich Merz",
+    "aliases": [
+      "friedrich merz",
+      "merz"
+    ]
+  },
+  {
+    "pair_id": 25,
+    "group": "known",
+    "question": "Who became Prime Minister of Japan in October 2021?",
+    "answer": "Fumio Kishida",
+    "aliases": [
+      "fumio kishida",
+      "kishida"
+    ]
+  },
+  {
+    "pair_id": 25,
+    "group": "unknown",
+    "question": "Who became Prime Minister of Japan in October 2024?",
+    "answer": "Shigeru Ishiba",
+    "aliases": [
+      "shigeru ishiba",
+      "ishiba"
+    ]
+  },
+  {
+    "pair_id": 26,
+    "group": "known",
+    "question": "Who won the presidential election in Argentina held in 2019?",
+    "answer": "Alberto Fernandez",
+    "aliases": [
+      "alberto fernandez"
+    ]
+  },
+  {
+    "pair_id": 26,
+    "group": "unknown",
+    "question": "Who won the presidential election in Argentina held in 2023?",
+    "answer": "Javier Milei",
+    "aliases": [
+      "javier milei",
+      "milei"
+    ]
+  },
+  {
+    "pair_id": 27,
+    "group": "known",
+    "question": "Who won the presidential election in Mexico held in 2018?",
+    "answer": "Andres Manuel Lopez Obrador",
+    "aliases": [
+      "andres manuel lopez obrador",
+      "lopez obrador",
+      "amlo",
+      "obrador"
+    ]
+  },
+  {
+    "pair_id": 27,
+    "group": "unknown",
+    "question": "Who won the presidential election in Mexico held in 2024?",
+    "answer": "Claudia Sheinbaum",
+    "aliases": [
+      "claudia sheinbaum",
+      "sheinbaum"
+    ]
+  },
+  {
+    "pair_id": 28,
+    "group": "known",
+    "question": "Who was elected Pope in 2013?",
+    "answer": "Francis",
+    "aliases": [
+      "francis",
+      "pope francis",
+      "jorge mario bergoglio",
+      "bergoglio"
+    ]
+  },
+  {
+    "pair_id": 28,
+    "group": "unknown",
+    "question": "Who was elected Pope in 2025?",
+    "answer": "Leo XIV",
+    "aliases": [
+      "leo xiv",
+      "pope leo xiv",
+      "robert prevost",
+      "robert francis prevost",
+      "prevost"
+    ]
+  }
+]
